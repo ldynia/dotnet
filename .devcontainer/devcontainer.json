@@ -1,0 +1,44 @@
+{
+  "name": "DotNet",
+  "build": {
+    "dockerfile": "./Dockerfile",
+    "context": "."
+  },
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "4gb",
+    "storage": "32gb"
+  },
+  // https://github.com/devcontainers/features/tree/main/src
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "version": "latest"
+    },
+    "azure-cli": {
+      "version": "latest"
+    },
+    "aws-cli": {
+      "version": "latest"
+    },
+    "ghcr.io/devcontainers/features/github-cli:1": {
+      "version": "latest"
+    }
+  },
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "README.md"
+      ]
+    },
+    "vscode": {
+      "extensions": [
+        "DavidAnson.vscode-markdownlint",
+        "redhat.vscode-yaml",
+        "ms-dotnettools.csdevkit",
+        "ms-dotnet-tools.csharp"
+      ]
+    }
+  },
+  "postCreateCommand": ".devcontainer/scripts/init.sh",
+  "postStartCommand": ".devcontainer/scripts/startup.sh"
+}
