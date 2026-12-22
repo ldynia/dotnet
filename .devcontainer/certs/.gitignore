@@ -1,0 +1,5 @@
+# Place CA certificates here for example Root CA certificates
+# Example:
+# organization-root-ca.crt
+*
+!.gitignore

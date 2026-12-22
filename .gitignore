@@ -41,6 +41,10 @@ ScaffoldingReadMe.txt
 # dotenv environment variables file
 .env
 
+# Machine/organization-specific root CA certificates for the dev container
+.devcontainer/certs/*
+!.devcontainer/certs/.gitkeep
+
 # Others
 ~$*
 *~

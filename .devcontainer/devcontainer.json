@@ -1,7 +1,8 @@
 {
   "name": "DotNet",
+  "runArgs": ["--name", "devcontainer-dotnet"],
   "build": {
-    "dockerfile": "./Dockerfile",
+    "dockerfile": "Dockerfile",
     "context": "."
   },
   "hostRequirements": {
@@ -11,16 +12,7 @@
   },
   // https://github.com/devcontainers/features/tree/main/src
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {
-      "version": "latest"
-    },
-    "azure-cli": {
-      "version": "latest"
-    },
-    "aws-cli": {
-      "version": "latest"
-    },
-    "ghcr.io/devcontainers/features/github-cli:1": {
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {
       "version": "latest"
     }
   },
@@ -32,10 +24,17 @@
     },
     "vscode": {
       "extensions": [
+        "aliasadidev.nugetpackagemanagergui",
+        "AmazonWebServices.aws-toolkit-vscode",
         "DavidAnson.vscode-markdownlint",
-        "redhat.vscode-yaml",
+        "ms-azuretools.vscode-containers",
+        "ms-dotnet-tools.csharp",
         "ms-dotnettools.csdevkit",
-        "ms-dotnet-tools.csharp"
+        "ms-dotnettools.csharp",
+        "ms-dotnettools.vscode-dotnet-runtime",
+        "ms-vscode.azurecli",
+        "muhammad-sammy.csharp",
+        "redhat.vscode-yaml"
       ]
     }
   },
